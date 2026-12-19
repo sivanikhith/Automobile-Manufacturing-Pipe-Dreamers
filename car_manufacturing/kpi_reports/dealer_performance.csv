@@ -1,0 +1,4 @@
+dealer_code,currency,total_units_sold,gross_revenue,total_discounts,net_revenue
+DL01,INR,6.0,8750000.0,199000.0,8551000.0
+DL02,INR,5.0,7300000.0,219000.0,7081000.0
+DL03,INR,4.0,6700000.0,273000.0,6427000.0

@@ -1,0 +1,5 @@
+model_code,model_name,currency,total_units_sold,net_revenue
+SED01,Aster,INR,5.0,6654000.0
+EV003,Volt,INR,4.0,6984000.0
+SUV02,Terra,INR,3.0,4452000.0
+SUV04,Nova,INR,3.0,3969000.0

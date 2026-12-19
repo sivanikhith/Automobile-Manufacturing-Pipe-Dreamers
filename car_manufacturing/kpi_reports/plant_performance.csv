@@ -1,0 +1,3 @@
+plant_code,production_records,total_units_produced,avg_production_hours,total_defects,total_rework_hours,first_pass_yield_pct
+PL02,10,10.0,16.5,0.0,0.0,100.0
+PL01,9,9.0,17.82,5.0,7.5,0.0

@@ -1,0 +1,2 @@
+production_records,total_units_produced,total_production_hours,avg_production_hours,total_rework_hours,total_defects,quality_known_records,quality_unknown_records,first_pass_yield_pct,defective_record_rate_pct
+19,19.0,325.4,17.13,7.5,5.0,4,15,25.0,75.0

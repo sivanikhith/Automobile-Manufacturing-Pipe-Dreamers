@@ -1,0 +1,4 @@
+primary_defect_code,production_records,total_defects,total_rework_hours
+PAINT,3,5.0,7.5
+NONE,1,0.0,0.0
+UNKNOWN,15,,

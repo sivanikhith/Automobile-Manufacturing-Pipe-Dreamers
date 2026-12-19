@@ -1,0 +1,5 @@
+day,table,before,inserted,updated,deleted,after
+2,fact_production,18,2,1,0,20
+2,fact_sales,13,2,1,1,14
+3,fact_production,20,0,2,1,19
+3,fact_sales,14,2,1,1,15
